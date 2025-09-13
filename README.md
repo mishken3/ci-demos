@@ -7,3 +7,5 @@
 * Jenkins
 * Bitbucket Pipelines
 * Gitlab
+
+тест для проверки
